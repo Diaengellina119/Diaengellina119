@@ -1,7 +1,9 @@
-<h1 align="center">Hi 👋, I'm Dia Engellina Putri, You can call me Engeliee </h1>
+<h1 align="center">Hi 👋, I'm Dia Engellina Putri </h1>
 <h3 align="center">IS student · UI/UX & Frontend · Figma · Design Thinking · Asah by Dicoding 2026 (AI Full-Stack Developer)</h3>
 
 <p align="left"> <img src="https://komarev.com/ghpvc/?username=diaengellina119&label=Profile%20views&color=0e75b6&style=flat" alt="diaengellina119" /> </p>
+
+-  You can call me Engeliee
 
 - 🔭 I’m currently working on [Habisin App](https://github.com/Diaengellina119/habisin-app)
 
