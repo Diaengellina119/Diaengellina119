@@ -10,9 +10,9 @@
 
 ### 🚀 About Me
 
-IS student · UI/UX &amp; Frontend · Figma · Design Thinking · Cohort Asah by Dicoding 2026 (AI Full-Stack Developer)
+IS student · UI/UX &amp; Frontend · Figma · Design Thinking · Asah by Dicoding 2026 (AI Full-Stack Developer)
 
-🔭 &nbsp;I'm currently working on **I’m currently working on [Habisin App](https://github.com/Diaengellina119/habisin-app.git)**  
+🔭 &nbsp;I'm currently working on **I’m currently working on [Habisin App](https://github.com/Diaengellina119/habisin-app) and [dapur-ladziz-capstone](https://github.com/Diaengellina119/dapur-laziz-capstone)**  
 🌱 &nbsp;I'm currently learning **UI/UX Design, Figma, Frontend Development**  
 👯 &nbsp;I'm looking to collaborate on **UI/UX and Frontend Development**  
 😄 &nbsp;Pronouns: **she/her**  
